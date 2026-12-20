@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio of Tamiru Gudeta, Information Science student and digital creator.">
+
+    <title>Tamiru Gudeta | Professional Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span>T</span> Tamiru.
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY DIGITAL WORLD</p>
+
+            <h1>
+                I'm Tamiru <span>Gudeta</span>
+            </h1>
+
+            <h2>Information Science Student</h2>
+
+            <p>
+                A passionate digital creator and technology enthusiast
+                interested in information systems, digital media,
+                social media management and creative innovation.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn">Explore My Work</a>
+
+                <a href="#about" class="btn btn-outline">About Me</a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="green-circle"></div>
+
+            <img src="images/profile.png" alt="Tamiru Gudeta">
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+
+        <div class="about-image">
+
+            <img src="images/profile.png" alt="Tamiru Gudeta">
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>ABOUT <span>ME</span></h2>
+
+            <h3>Information Science Student & Digital Creator</h3>
+
+            <p>
+                My name is Tamiru Gudeta. I am an Information Science
+                student passionate about technology, information
+                management and digital innovation.
+            </p>
+
+            <p>
+                I am interested in web development, digital content
+                creation, social media management and building
+                meaningful digital platforms.
+            </p>
+
+            <p>
+                My goal is to combine information science and
+                technology to create useful digital solutions
+                and professional projects.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+
+        <div class="section-heading">
+
+            <h2>MY <span>SERVICES</span></h2>
+
+            <p>What I am learning and working on</p>
+
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+
+                <div class="service-icon">⌨</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Creating modern websites using HTML,
+                    CSS and JavaScript.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">✦</div>
+
+                <h3>Digital Content Creation</h3>
+
+                <p>
+                    Developing educational and creative
+                    digital content for online platforms.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">◎</div>
+
+                <h3>Social Media Management</h3>
+
+                <p>
+                    Creating digital strategies and
+                    managing social media platforms.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+
+        <div class="section-heading">
+
+            <h2>MY <span>SKILLS</span></h2>
+
+            <p>My technical and professional interests</p>
+
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>HTML & CSS</h3>
+                <p>Learning website structure and styling.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>SQL</h3>
+                <p>Learning database management and queries.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>C++ Programming</h3>
+                <p>Developing programming and problem-solving skills.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Information Management</h3>
+                <p>Organizing and managing digital information.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+
+        <div class="section-heading">
+
+            <h2>MY <span>PROJECTS</span></h2>
+
+            <p>Explore my digital projects and creative work</p>
+
+        </div>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <div class="project-banner dragon-banner">
+                    <span>DRAGON TECH</span>
+                </div>
+
+                <h3>DragonTechEngineering</h3>
+
+                <p>
+                    A technology information platform sharing
+                    technology news, digital knowledge and
+                    educational content.
+                </p>
+
+                <a href="#contact" class="btn">Learn More →</a>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-banner mota-banner">
+                    <span>MOTA TRADES</span>
+                </div>
+
+                <h3>MOTA TRADES</h3>
+
+                <p>
+                    A Forex education brand focused on trading
+                    knowledge, market education and financial
+                    learning content.
+                </p>
+
+                <a href="#contact" class="btn">Learn More →</a>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-banner athletics-banner">
+                    <span>ATHLETICS</span>
+                </div>
+
+                <h3>Athletics Content</h3>
+
+                <p>
+                    Sports content focused on athletics,
+                    running, training, motivation and
+                    sports education.
+                </p>
+
+                <a href="#contact" class="btn">Learn More →</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+
+        <div class="section-heading">
+            <h2>CONTACT <span>ME</span></h2>
+            <p>Let's connect and create something amazing together.</p>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Get In Touch</h3>
+
+                <p>📧 Email: tgudeta78@gmail.com</p>
+
+                <p>📍 Location: Ethiopia</p>
+
+                <p>💼 Profession: Information Science Student</p>
+
+            </div>
+
+            <div class="contact-form">
+
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+
+                    <input type="email" placeholder="Your Email" required>
+
+                    <input type="text" placeholder="Subject" required>
+
+                    <textarea placeholder="Write your message..." required></textarea>
+
+                    <button type="submit">Send Message →</button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROFESSIONAL FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>TAMIRU<span>.</span></h2>
+                <p>Information Science Student</p>
+                <p>Digital Creator | Technology Enthusiast</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-social">
+
+                <h3>Connect With Me</h3>
+
+                <p>Follow me on my social media platforms.</p>
+
+                <div class="social-links">
+
+                    <a href="https://t.me/DragonTechEngineering" target="_blank" rel="noopener noreferrer">Telegram</a>
+
+                    <a href="https://www.tiktok.com/@mota_traderhost" target="_blank" rel="noopener noreferrer">TikTok</a>
+
+                    <a href="https://web.facebook.com/tamrat.gudeta.2025" target="_blank" rel="noopener noreferrer">Facebook</a>
+
+                    <a href="https://www.youtube.com/@TamiruGudeta-d3x" target="_blank" rel="noopener noreferrer">YouTube</a>
+
+                    <a href="https://linkedin.com/in/tamiru-gudeta-53770b457" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+                    <a href="https://github.com/tgudeta78-creator" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Tamiru Gudeta. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
